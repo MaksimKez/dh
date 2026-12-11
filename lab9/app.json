@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Lab 9",
+    "slug": "lab9",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light"
+  }
+}
