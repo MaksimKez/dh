@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-blade",
+  "name": "Obsidian Blade",
+  "damage": 42,
+  "defense": 8,
+  "rarity": "legendary",
+  "price": 9.99,
+  "description": "A paid premium weapon forged from volcanic glass.",
+  "imageFileName": "weapon.png"
+}
